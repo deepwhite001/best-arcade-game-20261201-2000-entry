@@ -1,0 +1,38 @@
+/* Lumen Drift page shell: dark cabinet backdrop, canvas centred, one hint line. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #05060f;
+  overflow: hidden;
+}
+
+#stage {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: radial-gradient(ellipse at 50% 40%, #0d1230 0%, #05060f 70%);
+}
+
+#game {
+  display: block;
+  max-width: 96vw;
+  max-height: 88vh;
+  border: 2px solid #2b3a6e;
+  border-radius: 8px;
+  box-shadow: 0 0 42px rgba(64, 120, 255, 0.35), 0 0 120px rgba(120, 80, 255, 0.18);
+  cursor: crosshair;
+  background: #070818;
+}
+
+#hint {
+  margin: 0;
+  font: 13px/1.4 "Segoe UI", system-ui, sans-serif;
+  letter-spacing: 0.06em;
+  color: #7d8fc9;
+  text-align: center;
+  user-select: none;
+}
